@@ -1,4 +1,6 @@
 import { configureStore, createSlice } from '@reduxjs/toolkit'
+import sizewiseReducer from './sizewiseSlice'
+import profileReducer from './profileSlice'
 
 const appSlice = createSlice({
   name: 'app',
@@ -9,6 +11,8 @@ const appSlice = createSlice({
 export const store = configureStore({
   reducer: {
     app: appSlice.reducer,
+    sizewise: sizewiseReducer,
+    profile: profileReducer,
   },
 })
 

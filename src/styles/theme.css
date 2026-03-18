@@ -1,5 +1,37 @@
 @custom-variant dark (&:is(.dark *));
 
+/* ── Sizewise design tokens ── */
+:root {
+  --sw-ink:        #1a1714;
+  --sw-ink-2:      #4a4540;
+  --sw-ink-3:      #8a8480;
+  --sw-sand:       #f5f2ed;
+  --sw-sand-2:     #ede8e1;
+  --sw-sand-3:     #ddd7ce;
+  --sw-white:      #ffffff;
+  --sw-accent:     #c8502a;
+  --sw-accent-2:   #e8d4cc;
+  --sw-accent-dark:#9e3d1e;
+  --sw-teal:       #1a6b5a;
+  --sw-teal-2:     #c8e8e0;
+  --sw-blue:       #1a4a7a;
+  --sw-blue-2:     #ccdcf0;
+  --sw-amber:      #a06010;
+  --sw-amber-2:    #f5e6cc;
+  --sw-green:      #1a6b2a;
+  --sw-green-2:    #c8ecd0;
+  --sw-red:        #a02020;
+  --sw-red-2:      #f5cccc;
+  --sw-font-serif: 'DM Serif Display', Georgia, serif;
+  --sw-font-sans:  'DM Sans', system-ui, sans-serif;
+  --sw-shadow:     0 2px 16px rgba(0,0,0,0.08);
+  --sw-shadow-md:  0 4px 24px rgba(0,0,0,0.12);
+  --sw-radius:     12px;
+  --sw-radius-sm:  8px;
+  --sw-radius-pill:100px;
+  --sw-transition: 0.18s ease;
+}
+
 :root {
     --font-size: 16px;
     --background: #ffffff;
